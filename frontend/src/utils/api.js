@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance pointing to your backend API
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api',
+    baseURL: import.meta.env.VITE_API_BASE_URL || 'https://eventsphere-production-1bb9.up.railway.app',
     headers: {
         'Content-Type': 'application/json',
     },
